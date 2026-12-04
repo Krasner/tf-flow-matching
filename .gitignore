@@ -1,0 +1,11 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# training outputs
+checkpoints/
+*.weights.h5
+
+# generated animations (PNG figures are tracked)
+figures/*.mp4
